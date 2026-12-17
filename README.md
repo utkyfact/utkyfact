@@ -6,7 +6,7 @@
 ```python
 class About:
     """
-    Full-stack developer focused on real, shipped products — not demos.
+    Software developer focused on real, shipped products — not demos.
     I own features end-to-end: database, API, UI and deployment.
     Comfortable across Python, Node.js, React and PHP, and I self-host what I build.
     """
