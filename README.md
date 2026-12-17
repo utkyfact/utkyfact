@@ -1,5 +1,5 @@
 <h2 align="center">Hi, I'm Utku 👋</h2>
-<p align="center">Full-stack developer from Turkey 🇹🇷 — I build, ship and self-host real products.</p>
+<p align="center">Software developer from Turkey 🇹🇷 — I build, ship and self-host real products.</p>
 
 ###
 
